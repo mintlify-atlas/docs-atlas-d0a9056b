@@ -1,0 +1,93 @@
+{
+  "projectType": "saas",
+  "projectName": "Chets Nuts Foods",
+  "projectDescription": "Sistema web para optimizar la gestión de guías de remisión de empresas con flota de vehículos propia.",
+  "theme": "willow",
+  "primaryColor": "#137fec",
+  "lightColor": "#60a5fa",
+  "darkColor": "#0b0f14",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/gre-management",
+              "features/employee-management",
+              "features/vehicle-management",
+              "features/establishment-management",
+              "features/tracking"
+            ]
+          },
+          {
+            "group": "User Roles",
+            "pages": [
+              "roles/administrator",
+              "roles/worker",
+              "roles/driver"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/setup",
+              "development/project-structure",
+              "development/components",
+              "development/api-integration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Components",
+        "groups": [
+          {
+            "group": "UI Components",
+            "pages": [
+              "components/table",
+              "components/loading",
+              "components/pagination",
+              "components/map"
+            ]
+          },
+          {
+            "group": "Feature Components",
+            "pages": [
+              "components/gre-components",
+              "components/employee-components",
+              "components/vehicle-components"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Gestión completa de guías de remisión (crear, editar, visualizar, eliminar)",
+    "Sistema de roles y permisos (Administrador, Trabajador, Chofer)",
+    "Gestión de empleados, vehículos y establecimientos",
+    "Seguimiento en tiempo real de transportes",
+    "Sistema de autenticación con JWT",
+    "Interfaz responsive con Tailwind CSS",
+    "Arquitectura basada en características (features)"
+  ],
+  "publicApiSurface": [
+    "GRE API - /api/gre (CRUD de guías de remisión)",
+    "Empleados API - /api/empleados (gestión de empleados)",
+    "Vehículos API - /api/vehiculos (gestión de vehículos)",
+    "Establecimientos API - /api/establecimientos (gestión de establecimientos)",
+    "Usuario API - /api/usuario (información de usuario)",
+    "Transporte API - /api/transporte (actualización de estado)",
+    "Seguimiento API - /api/seguimiento (tracking de transportes)"
+  ]
+}
